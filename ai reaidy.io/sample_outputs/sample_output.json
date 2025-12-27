@@ -1,0 +1,56 @@
+{
+  "status": "ok",
+  "fields": {
+    "Name": {
+      "value": "John Doe",
+      "ocr_confidence": 92.5,
+      "regex_valid": true,
+      "ml_score": 0.98,
+      "accepted": true,
+      "raw": {
+        "value": "John Doe",
+        "confidence": 92.5,
+        "line_text": "Name: John Doe"
+      }
+    },
+    "Date of Birth": {
+      "value": "01/12/1985",
+      "ocr_confidence": 85.0,
+      "regex_valid": true,
+      "ml_score": 0.95,
+      "accepted": true,
+      "raw": {
+        "value": "01/12/1985",
+        "confidence": 85.0,
+        "line_text": "DOB: 01/12/1985"
+      }
+    },
+    "Email": {
+      "value": "john.doe@example.com",
+      "ocr_confidence": 89.0,
+      "regex_valid": true,
+      "ml_score": 0.99,
+      "accepted": true,
+      "raw": {
+        "value": "john.doe@example.com",
+        "confidence": 89.0,
+        "line_text": "Email: john.doe@example.com"
+      }
+    },
+    "Phone": {
+      "value": "+1 (555) 123-4567",
+      "ocr_confidence": 84.0,
+      "regex_valid": true,
+      "ml_score": 0.9,
+      "accepted": true,
+      "raw": {
+        "value": "+1 (555) 123-4567",
+        "confidence": 84.0,
+        "line_text": "Phone: +1 (555) 123-4567"
+      }
+    }
+  },
+  "meta": {
+    "num_fields_found": 4
+  }
+}
